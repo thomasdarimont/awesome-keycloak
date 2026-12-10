@@ -413,6 +413,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 *  [univention](https://www.univention.com/)
 *  [Keymate](https://keymate.io)
 *  [Perfsys](https://perfsys.com/solutions/keycloak-sso/) - Managed Keycloak deployment and SSO integration on AWS.
+*  [Keycloak operations by MLabs](https://www.mlabs.city/operations) - patching, upgrades and named ownership for self-hosted Keycloak, backed by published upgrade lab runs.
 
 ## Miscellaneous
 *  [Find sites using Keycloak with google](https://www.google.de/search?q=inurl%3Aauth+inurl%3Arealms+inurl%3Aprotocol&oq=inurl%3A&client=ubuntu&sourceid=chrome&ie=UTF-8)
