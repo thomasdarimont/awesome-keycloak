@@ -324,6 +324,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 *  [Online Keycloak Theme Editor](https://keycloak-theme-editor.org/) for plain Keycloak Themes
 *  [cloakey Online Theme Editor](https://cloakey.dev/) for Keycloakify based Themes
 *  [Tailcloakify - A Keycloak theme based on Keycloakify and Tailwind](https://github.com/ALMiG-Kompressoren-GmbH/tailcloakify)
+*  [Ant Design login theme, built with Keycloakify](https://github.com/Uno-Takashi/keycloakify-antd)
 
 ## Docker
 *  [Official Keycloak Docker Images](https://github.com/jboss-dockerfiles/keycloak)
