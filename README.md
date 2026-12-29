@@ -269,6 +269,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 *  [Keycloak Vault Provider for OpenBao and HashiCorp Vault](https://github.com/Nordix/keycloak-secrets-vault-provider)
 *  [Keycloak Redis Cache](https://github.com/p2-inc/keycloak-redis-cache)
 *  [Cloudflare Turnstile support for Keycloak](https://github.com/systemofapwne/keycloak-turnstile)
+*  [Keycloak Email Senders: Send Email via Amazon SES, Microsoft 365, Google Workspace, SendGrid, Mailgun, Postmark or Resend APIs](https://github.com/lorexoff/keycloak-email-senders)
 
 ## Integrations
 *  [Keycloak HTTP/MQTT/CoAP IoT Brokers Adapter](https://github.com/authbroker/authbroker)
